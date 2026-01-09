@@ -20,5 +20,6 @@ print(f"생성된 상품 개수: {len(상품목록)}")
 def 데이터_저장(보낼데이터):
     with open("데이터.json", "w", encoding="utf-8") as 파일:
         json.dump(보낼데이터, 파일, indent=4, ensure_ascii=False)
-
     print("파일 저장 완료!")
+
+데이터_저장(상품목록)
