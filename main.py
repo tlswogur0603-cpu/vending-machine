@@ -7,7 +7,6 @@ product_list = []
 
 # 파트 2: 상품 데이터 생성 로직
 for i in range(1, 51):
-    
     random_stock = random.randint(0, 10)
     new_product = {
         "id": 100 + i,
